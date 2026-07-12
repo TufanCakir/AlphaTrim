@@ -1,0 +1,101 @@
+{
+    "common.add": "Add",
+    "common.cancel": "Cancel",
+    "tab.editor": "Editor",
+    "tab.settings": "Settings",
+    "editor.empty.title": "Choose Image",
+    "editor.empty.description":
+        "Choose a photo. The app removes the background and creates a PNG with your selected background.",
+    "editor.processing": "Removing background",
+    "editor.toolbox": "Tools",
+    "editor.tool.text": "Text",
+    "editor.tool.emoji": "Emoji",
+    "editor.tool.symbol": "Symbol",
+    "editor.tool.sticker": "Image",
+    "editor.tool.backgroundPhoto": "Photo BG",
+    "editor.tool.clear": "Clear",
+    "editor.text.placeholder": "Write text",
+    "editor.emoji.placeholder": "Emoji",
+    "editor.symbol.placeholder": "SF Symbol",
+    "editor.background": "Background",
+    "editor.background.transparent": "Transparent",
+    "editor.background.solid": "Color",
+    "editor.background.linear": "Linear",
+    "editor.background.mesh": "Mesh",
+    "editor.background.photo": "Photo",
+    "editor.background.photo.hint":
+        "Choose a background photo with the Photo BG tool button.",
+    "editor.background.color": "Color",
+    "editor.gradient.start": "Start color",
+    "editor.gradient.end": "End color",
+    "editor.mesh.topLeft": "Top left",
+    "editor.mesh.topRight": "Top right",
+    "editor.mesh.bottomLeft": "Bottom left",
+    "editor.mesh.bottomRight": "Bottom right",
+    "editor.export.format": "Export format",
+    "editor.export.noTransparency":
+        "This format does not support transparency. Transparent areas are filled with white.",
+    "editor.chooseImage": "Choose Image",
+    "editor.chooseAnotherImage": "Choose Another Image",
+    "editor.sharePNG": "Share PNG",
+    "editor.shareFile": "Share File",
+    "editor.savingToPhotos": "Saving to Photos",
+    "editor.saveToPhotos": "Save to Photos",
+    "editor.savedToPhotos": "File saved to Photos.",
+    "settings.title": "Settings",
+    "settings.section.appearance": "Appearance",
+    "settings.section.about": "About",
+    "settings.theme": "Theme",
+    "settings.theme.system": "System",
+    "settings.theme.light": "Light",
+    "settings.theme.dark": "Dark",
+    "settings.language": "Language",
+    "settings.language.system": "System",
+    "settings.language.german": "German",
+    "settings.language.english": "English",
+    "settings.app.version": "App Version",
+    "settings.app.build": "Build",
+    "settings.system.ios": "iOS Version",
+    "settings.onboarding": "View Onboarding",
+    "settings.rateApp": "Rate App",
+    "onboarding.title": "Welcome",
+    "onboarding.action.start": "Get Started",
+    "onboarding.action.next": "Next",
+    "onboarding.action.back": "Back",
+    "onboarding.page.remove.title": "Remove Backgrounds",
+    "onboarding.page.remove.message":
+        "Choose an image. AlphaTrim detects the subject and creates a clean cutout export.",
+    "onboarding.page.remove.bullet.1":
+        "The foreground mask is created locally with Apple Vision.",
+    "onboarding.page.remove.bullet.2":
+        "Transparent exports stay transparent when the target format supports alpha.",
+    "onboarding.page.background.title": "Choose Backgrounds",
+    "onboarding.page.background.message":
+        "Style your subject with transparency, a color, linear gradient, mesh gradient, or your own photo.",
+    "onboarding.page.background.bullet.1":
+        "Colors use Apple’s native ColorPicker.",
+    "onboarding.page.background.bullet.2":
+        "Photo backgrounds are aspect-filled into the export canvas.",
+    "onboarding.page.edit.title": "Edit and Design",
+    "onboarding.page.edit.message":
+        "Add colors, gradients, photos, text, emojis, SF Symbols, or your own image layers.",
+    "onboarding.page.edit.bullet.1":
+        "Add text, emojis, and symbols from compact tool sheets.",
+    "onboarding.page.edit.bullet.2":
+        "Add your own images as stickers through the photo picker.",
+    "onboarding.page.export.title": "Export and Share",
+    "onboarding.page.export.message":
+        "Export as PNG, JPEG, HEIC, or PDF. Formats without transparency are rendered with a background automatically.",
+    "onboarding.page.export.bullet.1": "PNG and PDF can preserve transparency.",
+    "onboarding.page.export.bullet.2":
+        "JPEG, HEIC, and other non-alpha formats are flattened cleanly.",
+    "error.imageImportFailed": "The image could not be loaded.",
+    "error.noForegroundDetected":
+        "Vision could not detect a clear foreground subject in the image.",
+    "error.renderingFailed": "The cutout image could not be rendered.",
+    "error.pngExportFailed": "The PNG could not be created.",
+    "error.exportFailed": "The file could not be created in this format.",
+    "error.photoLibraryAccessDenied":
+        "The app is not allowed to save images to Photos.",
+    "error.photoSaveFailed": "The file could not be saved to Photos."
+}

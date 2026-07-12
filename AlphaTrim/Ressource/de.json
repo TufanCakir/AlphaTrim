@@ -1,0 +1,105 @@
+{
+    "common.add": "Hinzufügen",
+    "common.cancel": "Abbrechen",
+    "tab.editor": "Editor",
+    "tab.settings": "Einstellungen",
+    "editor.empty.title": "Bild auswählen",
+    "editor.empty.description":
+        "Wähle ein Foto aus. Die App entfernt den Hintergrund und erstellt ein PNG mit deinem gewählten Hintergrund.",
+    "editor.processing": "Hintergrund wird entfernt",
+    "editor.toolbox": "Werkzeuge",
+    "editor.tool.text": "Text",
+    "editor.tool.emoji": "Emoji",
+    "editor.tool.symbol": "Symbol",
+    "editor.tool.sticker": "Bild",
+    "editor.tool.backgroundPhoto": "Foto BG",
+    "editor.tool.clear": "Leeren",
+    "editor.text.placeholder": "Text schreiben",
+    "editor.emoji.placeholder": "Emoji",
+    "editor.symbol.placeholder": "SF Symbol",
+    "editor.background": "Hintergrund",
+    "editor.background.transparent": "Transparent",
+    "editor.background.solid": "Farbe",
+    "editor.background.linear": "Linear",
+    "editor.background.mesh": "Mesh",
+    "editor.background.photo": "Foto",
+    "editor.background.photo.hint":
+        "Wähle ein Hintergrundfoto über den Foto-BG-Button in den Werkzeugen.",
+    "editor.background.color": "Farbe",
+    "editor.gradient.start": "Startfarbe",
+    "editor.gradient.end": "Endfarbe",
+    "editor.mesh.topLeft": "Oben links",
+    "editor.mesh.topRight": "Oben rechts",
+    "editor.mesh.bottomLeft": "Unten links",
+    "editor.mesh.bottomRight": "Unten rechts",
+    "editor.export.format": "Exportformat",
+    "editor.export.noTransparency":
+        "Dieses Format unterstützt keine Transparenz. Transparente Bereiche werden mit Weiß gefüllt.",
+    "editor.chooseImage": "Bild wählen",
+    "editor.chooseAnotherImage": "Anderes Bild wählen",
+    "editor.sharePNG": "PNG teilen",
+    "editor.shareFile": "Datei teilen",
+    "editor.savingToPhotos": "Speichert in Fotos",
+    "editor.saveToPhotos": "In Fotos speichern",
+    "editor.savedToPhotos": "Datei wurde in Fotos gespeichert.",
+    "settings.title": "Einstellungen",
+    "settings.section.appearance": "Darstellung",
+    "settings.section.about": "Info",
+    "settings.theme": "Theme",
+    "settings.theme.system": "System",
+    "settings.theme.light": "Hell",
+    "settings.theme.dark": "Dunkel",
+    "settings.language": "Sprache",
+    "settings.language.system": "System",
+    "settings.language.german": "Deutsch",
+    "settings.language.english": "Englisch",
+    "settings.app.version": "App-Version",
+    "settings.app.build": "Build",
+    "settings.system.ios": "iOS-Version",
+    "settings.onboarding": "Onboarding ansehen",
+    "settings.rateApp": "App bewerten",
+    "onboarding.title": "Willkommen",
+    "onboarding.action.start": "Loslegen",
+    "onboarding.action.next": "Weiter",
+    "onboarding.action.back": "Zurück",
+    "onboarding.page.remove.title": "Hintergrund entfernen",
+    "onboarding.page.remove.message":
+        "Wähle ein Bild aus. AlphaTrim erkennt das Motiv und erstellt daraus einen freigestellten Export.",
+    "onboarding.page.remove.bullet.1":
+        "Die Vordergrundmaske wird lokal mit Apple Vision erzeugt.",
+    "onboarding.page.remove.bullet.2":
+        "Der transparente Export bleibt erhalten, wenn das Zielformat Alpha unterstützt.",
+    "onboarding.page.background.title": "Hintergründe wählen",
+    "onboarding.page.background.message":
+        "Gestalte dein Motiv mit transparentem Hintergrund, Farbe, linearem Verlauf, Mesh-Gradient oder einem eigenen Foto.",
+    "onboarding.page.background.bullet.1":
+        "Farben wählst du mit dem nativen ColorPicker.",
+    "onboarding.page.background.bullet.2":
+        "Foto-Hintergründe werden passend auf die Exportfläche gefüllt.",
+    "onboarding.page.edit.title": "Bearbeiten und gestalten",
+    "onboarding.page.edit.message":
+        "Füge Farben, Verläufe, Fotos, Text, Emojis, SF Symbols oder eigene Bilder als Layer hinzu.",
+    "onboarding.page.edit.bullet.1":
+        "Text, Emojis und Symbole fügst du über kompakte Werkzeug-Sheets hinzu.",
+    "onboarding.page.edit.bullet.2":
+        "Eigene Bilder können als Sticker über den Fotowähler hinzugefügt werden.",
+    "onboarding.page.export.title": "Exportieren und teilen",
+    "onboarding.page.export.message":
+        "Exportiere als PNG, JPEG, HEIC oder PDF. Formate ohne Transparenz werden automatisch mit Hintergrund gerendert.",
+    "onboarding.page.export.bullet.1":
+        "PNG und PDF können Transparenz behalten.",
+    "onboarding.page.export.bullet.2":
+        "JPEG, HEIC und weitere nicht transparente Formate werden sauber abgeflacht.",
+    "error.imageImportFailed": "Das Bild konnte nicht geladen werden.",
+    "error.noForegroundDetected":
+        "Vision konnte kein klares Vordergrundmotiv im Bild erkennen.",
+    "error.renderingFailed":
+        "Das freigestellte Bild konnte nicht gerendert werden.",
+    "error.pngExportFailed": "Das PNG konnte nicht erstellt werden.",
+    "error.exportFailed":
+        "Die Datei konnte in diesem Format nicht erstellt werden.",
+    "error.photoLibraryAccessDenied":
+        "Die App darf keine Bilder in Fotos speichern.",
+    "error.photoSaveFailed":
+        "Die Datei konnte nicht in Fotos gespeichert werden."
+}

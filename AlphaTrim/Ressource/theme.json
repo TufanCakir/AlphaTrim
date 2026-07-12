@@ -1,0 +1,16 @@
+{
+    "themes": [
+        {
+            "id": "system",
+            "titleKey": "settings.theme.system"
+        },
+        {
+            "id": "light",
+            "titleKey": "settings.theme.light"
+        },
+        {
+            "id": "dark",
+            "titleKey": "settings.theme.dark"
+        }
+    ]
+}
